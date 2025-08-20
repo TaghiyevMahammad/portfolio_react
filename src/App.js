@@ -1,8 +1,9 @@
 import './App.css';
 import LightRays  from './components/LightRays';
 import GooeyNav from './components/GooeyNav';
-import BlurText from "./sections/BlurText";
-
+import Hero from './sections/Hero';
+import About from './sections/About';
+import Projects from './sections/Projects';
 function App() {
   const items = [
   { label: "About", href: "#" },
@@ -11,15 +12,13 @@ function App() {
   { label: "Skills", href: "#" },
   { label: "Contact", href: "#" },
 ];
-  const handleAnimationComplete = () => {
-  console.log('Animation completed!');
-};
   return (
     <div className='App'>
+       <Hero/>
               <div style={{ width: '100%', height: '800px', position: 'absolute' }}>
       <LightRays
         raysOrigin="top-center"
-        raysColor="#00ffff"
+        raysColor="rgba(132, 0, 255, 0.2)"
         raysSpeed={1.5}
         lightSpread={0.8}
         rayLength={1.2}
@@ -41,16 +40,12 @@ function App() {
     timeVariance={300}
     colors={[1, 2, 3, 1, 2, 3, 1, 4]}
   />
-</div >
-    <BlurText 
-  text="Hi,That's me !"
-  delay={150}
-  animateBy="words"
-  direction="top"
-  onAnimationComplete={handleAnimationComplete}
-  className="centered-text"
-/>
-    
+  
+  </div >
+  <About/>
+  <Projects/>
+ 
+
     </div>
   );
 }

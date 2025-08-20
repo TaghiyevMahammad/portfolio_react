@@ -81,7 +81,7 @@ const BlurText = ({
     <p
       ref={ref}
       className={className}
-      style={{ display: 'flex', flexWrap: 'wrap',color:'white',justifyContent:'center',fontSize:'600%',position:'relative',textAlign:'center'}}
+      style={{ display: 'flex', flexWrap: 'wrap',color:'white',justifyContent:'center',fontSize:'600%',position:'absolute',textAlign:'center',paddingBlock:'200px'}}
     >
       {elements.map((segment, index) => {
         const animateKeyframes = buildKeyframes(fromSnapshot, toSnapshots);

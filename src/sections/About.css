@@ -1,0 +1,6 @@
+.shinytext {
+    display: flex;
+    justify-content: center;
+    padding-top: 120px;
+    font-size: 300%;
+}
