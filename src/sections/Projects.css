@@ -1,13 +1,12 @@
-.shinytext {
+.shinytext2 {
     display: flex;
     justify-content: center;
     padding-top: 120px;
     font-size: 300%;
-    padding-bottom: 150px;
+    padding-bottom: 250px;
 }
 
-.magicbento {
+.myprojects {
     display: flex;
-    justify-content: center;
-    padding-right: 45px;
+    justify-content: space-around;
 }
