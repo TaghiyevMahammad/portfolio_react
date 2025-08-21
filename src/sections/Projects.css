@@ -10,3 +10,10 @@
     display: flex;
     justify-content: space-around;
 }
+
+@media screen and (max-width:1400px) {
+    .myprojects {
+        display: grid;
+        flex-direction: column;
+    }
+}
